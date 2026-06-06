@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Пелярчук Надежда | Руководитель проектной группы</title>
+  <meta name="description" content="Интерактивное портфолио руководителя проектной группы, инженера-конструктора и BIM-специалиста.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="В начало">
+      <span class="brand-mark">PN</span>
+      <span>Пелярчук Надежда</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#viewer">3D</a>
+      <a href="#profile">Профиль</a>
+      <a href="#experience">Опыт</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BIM • Revit • SCAD • Tekla • Dynamo</p>
+        <h1>Руководитель проектной группы</h1>
+        <p class="lead">
+          Инженер-конструктор и проектировщик с опытом координации проектной группы,
+          работы с рабочей документацией, расчетами строительных конструкций и BIM-моделями.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#viewer">Открыть 3D-блок</a>
+          <a class="button secondary" href="mailto:nadin120895@gmail.com">Связаться</a>
+        </div>
+      </div>
+
+      <aside class="hero-panel" aria-label="Краткая информация">
+        <div class="metric">
+          <span>7+ лет</span>
+          <p>опыта в проектировании и сопровождении строительства</p>
+        </div>
+        <div class="metric">
+          <span>АЭС Аккую</span>
+          <p>международный объект, Турция</p>
+        </div>
+        <div class="metric">
+          <span>Москва</span>
+          <p>гибрид, офис, удаленно; редкие командировки</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="viewer" class="viewer-section">
+      <div class="section-head">
+        <p class="eyebrow">Интерактивная часть</p>
+        <h2>3D-модель проекта</h2>
+        <p>
+          Модель загружена в формате GLB. Ее можно вращать, приближать и рассматривать
+          прямо на странице.
+        </p>
+      </div>
+
+      <div class="viewer-layout">
+        <div class="model-stage" aria-label="Интерактивная 3D-модель">
+          <model-viewer
+            src="./assets/model.glb"
+            camera-controls
+            auto-rotate
+            shadow-intensity="0.8"
+            exposure="0.9"
+            interaction-prompt="auto"
+            camera-orbit="35deg 68deg auto"
+            field-of-view="38deg"
+            ar
+          >
+            <div class="model-loading" slot="poster">Загрузка 3D-модели</div>
+          </model-viewer>
+        </div>
+        <div class="viewer-notes">
+          <h3>Что можно добавить позже</h3>
+          <ul>
+            <li>точки интереса с подписями по конструкциям и узлам;</li>
+            <li>переключение видов: расчетная схема, BIM-модель, визуализация;</li>
+            <li>краткие пояснения к роли в проекте.</li>
+            <li>превью-изображение для быстрой загрузки первого экрана.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile" class="content-band">
+      <div class="section-head">
+        <p class="eyebrow">Профиль</p>
+        <h2>Инженерная и BIM-экспертиза</h2>
+      </div>
+      <div class="profile-grid">
+        <article>
+          <h3>Координация группы</h3>
+          <p>
+            Организация работы команды по расчетам металлических и железобетонных конструкций,
+            внесению изменений в рабочую документацию и подготовке 3D-визуализаций.
+          </p>
+        </article>
+        <article>
+          <h3>Проектирование</h3>
+          <p>
+            Разработка проектной и рабочей документации в Revit, оформление стадий П и Р,
+            получение объемов и спецификаций, взаимодействие со смежными разделами.
+          </p>
+        </article>
+        <article>
+          <h3>Расчеты</h3>
+          <p>
+            Расчет строительных конструкций в SCAD, включая металлические и железобетонные
+            конструкции, фундаменты и опорные конструкции.
+          </p>
+        </article>
+        <article>
+          <h3>BIM-настройка</h3>
+          <p>
+            Настройка шаблонов Revit, разработка семейств, поддержка библиотек и автоматизация
+            процессов средствами Dynamo.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="timeline-section">
+      <div class="section-head">
+        <p class="eyebrow">Опыт</p>
+        <h2>Ключевые этапы</h2>
+      </div>
+      <div class="timeline">
+        <article>
+          <time>Март 2024 — настоящее время</time>
+          <h3>TSM Enerji · Руководитель группы</h3>
+          <p>
+            Объект «АЭС Аккую», Турция. Координация группы, расчеты конструкций в SCAD
+            в связке с Revit, изменения в РД, 3D-визуализации, шаблоны Revit, семейства,
+            Dynamo, дополнительно КМД в Tekla.
+          </p>
+        </article>
+        <article>
+          <time>Ноябрь 2023 — февраль 2024</time>
+          <h3>TSM Enerji · Главный специалист</h3>
+          <p>
+            Входной контроль рабочей документации, анализ выдачи РД под потребности строительства,
+            взаимодействие с проектным блоком, согласование изменений, отчеты и деловая переписка.
+          </p>
+        </article>
+        <article>
+          <time>Март 2022 — октябрь 2023</time>
+          <h3>TSM Enerji · Ведущий специалист</h3>
+          <p>
+            Входной контроль РД, анализ выхода документации, подготовка отчетов и презентаций
+            по объекту «АЭС Аккую».
+          </p>
+        </article>
+        <article>
+          <time>Август 2019 — сентябрь 2021</time>
+          <h3>ТЕС-Проект · Инженер-проектировщик</h3>
+          <p>
+            Проектирование в Revit, оформление стадий П и Р, расчеты в SCAD, разработка
+            шаблонов и семейств Revit, прохождение экспертизы.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="education-section">
+      <div class="section-head">
+        <p class="eyebrow">Образование</p>
+        <h2>Томский государственный архитектурно-строительный университет</h2>
+        <p>
+          Строительство уникальных зданий и сооружений. Диплом инженера-строителя с отличием.
+          Английский язык: A2.
+        </p>
+      </div>
+    </section>
+
+    <section id="contacts" class="contacts-section">
+      <div>
+        <p class="eyebrow">Контакты</p>
+        <h2>Связаться по проектам и вакансиям</h2>
+      </div>
+      <div class="contact-list">
+        <a href="mailto:nadin120895@gmail.com">nadin120895@gmail.com</a>
+        <a href="tel:+79951527546">+7 995 152-75-46</a>
+        <span>Москва · Россия</span>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
